@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+run/
+config.json
+accounts.json
+*.tmp
+*.bak-*
