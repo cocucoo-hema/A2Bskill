@@ -12,7 +12,7 @@
 
 ```bash
 # 方式一：git clone
-git clone https://github.com/cocucoo-hema/<新仓库名>.git ~/.workbuddy/skills/model-bridge
+git clone https://github.com/cocucoo-hema/A2Bskill.git ~/.workbuddy/skills/model-bridge
 
 # 方式二：GitHub 页面 Code → Download ZIP，解压到 ~/.workbuddy/skills/model-bridge/
 ```
