@@ -8,16 +8,25 @@
 
 ## 快速安装
 
-### 作为 WorkBuddy Skill 使用
+### 作为 Skill 使用（按你用的智能体选一行）
 
 ```bash
-# 方式一：git clone
+# WorkBuddy
 git clone https://github.com/cocucoo-hema/A2Bskill.git ~/.workbuddy/skills/model-bridge
 
-# 方式二：GitHub 页面 Code → Download ZIP，解压到 ~/.workbuddy/skills/model-bridge/
+# dsh（DeepSeek Harness，全局）
+git clone https://github.com/cocucoo-hema/A2Bskill.git ~/.dsh/skills/model-bridge
+
+# OpenCode（全局）
+git clone https://github.com/cocucoo-hema/A2Bskill.git ~/.config/opencode/skills/model-bridge
+
+# 多个智能体共用一份（dsh / OpenCode 都认这个目录）
+git clone https://github.com/cocucoo-hema/A2Bskill.git ~/.agents/skills/model-bridge
 ```
 
-安装后，在 WorkBuddy 对话里直接说「把 Loomy 的模型接到 dsh」或「用我的某平台账号给 WorkBuddy 供模型」即可触发。
+不用 git 也行：GitHub 页面 Code → Download ZIP，解压到上面对应的 `model-bridge/` 目录即可。豆包工作没有本地 skill 目录，把本仓库的 `SKILL.md` 内容发给它、让它照着做，或者用下面的脚手架自建。
+
+安装后，在对话里直接说「把 Loomy 的模型接到 dsh」或「用我的某平台账号给 WorkBuddy 供模型」即可触发。
 
 ### 不用 Skill，直接用脚手架自建
 
